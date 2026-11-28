@@ -1,4 +1,4 @@
-<h1 align="center">Pixel Ninja</h1>
+<h1 align="center">Pixel Ninja &nbsp;<img src="ninja_recortado.png" alt="" width="32" align="absmiddle"></h1>
 
 <p align="center">
   Juego de plataformas 2D para PC.<br>
@@ -76,4 +76,4 @@ git clone https://github.com/Franciscaii/GameUnity_PixelNinja.git
 | [`Assets/`](Assets/) | Escenas y recursos del juego. |
 | [`Assets/Scenes/SampleScene.unity`](Assets/Scenes/SampleScene.unity) | Escena habilitada en la configuración de compilación. |
 | [`Packages/manifest.json`](Packages/manifest.json) | Dependencias del proyecto. |
-| [`ProjectSettings/`](ProjectSettings/) | Configuración del proyecto y versión del editor.
+| [`ProjectSettings/`](ProjectSettings/) | Configuración del proyecto y versión del editor. |
