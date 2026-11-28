@@ -1,72 +1,79 @@
-# 🎮 Pixel Ninja - Juego en Unity 2D
+<h1 align="center">Pixel Ninja</h1>
 
-## 🛠 Motor y Plataforma
-- **Motor:** Unity **2022.3.43f1** 🚀 (Versión específica utilizada para el desarrollo).
-- **Plataforma:** PC 💻
+<p align="center">
+  Juego de plataformas 2D para PC.<br>
+  Recorre cuatro niveles, esquiva trampas y recoge la copa final.
+</p>
 
----
-
-## 🎯 Mecánicas Principales
-
-### 🏃 Movimiento del Jugador
-- Puede **correr** hacia adelante o atrás.
-- Puede **saltar** para esquivar obstáculos.
-
-### 🏆 Interacciones con el Entorno
-- Recoge objetos como **trofeos de victoria** y **frutas** 🍎🍌 en las cuatro etapas.
-- Puede **mover cajas** 📦 para superar obstáculos.
-
-### 👾 Sistema de Enemigos
-- Los enemigos tienen un área de movimiento definida.
-- Se desplazan **horizontalmente**, caminando o volando de un lado a otro.
-- Cambian la dirección de su rostro según su movimiento.
-- Si el jugador **colisiona** con un enemigo, **pierde** ❌.
-
-### 📈 Progresión
-- **4 niveles** con diferentes temáticas y obstáculos.
-- En el último nivel, el jugador debe recoger **la copa** 🏆 para ganar.
-
-### 🎨 Estilo Visual
-- **Pixel Art Kawaii/Cute** 🌸 con predominancia de colores **pastel**.
-- A pesar de su apariencia amigable, el juego incluye **trampas hostiles** como:
-  - **Púas** ⚔️
-  - **Mazas giratorias** 🔩
-  - **Fuego** 🔥
-  - **Sierras** ⚙️
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-2022.3.43f1-222222?logo=unity" alt="Unity 2022.3.43f1">
+  <img src="https://img.shields.io/badge/Plataforma-PC-0078d6" alt="Plataforma PC">
+</p>
 
 ---
 
-## 📋 Paneles del Juego
+## Video
 
-- **📜 Menú Principal:** Muestra el nombre del juego con opciones para ver las instrucciones o iniciar.
-- **📖 Instrucciones:** Explicación breve sobre los controles y mecánicas.
-- **🏅 You Win:** Aparece cuando el jugador gana, con opciones para reiniciar o salir.
-- **❌ Game Over:** Se muestra cuando el jugador pierde, permitiendo reiniciar o salir.
-- **🔚 Fin:** Indica el final del juego si el jugador selecciona **salir**.
+[Ver la demostración en YouTube](https://www.youtube.com/watch?v=KPqFYElM3qQ)
+
+![Vista previa de Pixel Ninja](Captura%20de%20pantalla%202025-01-18%20154633.png)
 
 ---
 
-## 🕹️ Instrucciones de Uso
+## Descripción
 
-### ✅ Requisitos Previos
-- Instala **Unity 2022.3.43f1** para evitar problemas de compatibilidad.
+| Género | Niveles | Estilo visual |
+|---|---|---|
+| Plataformas 2D | Cuatro etapas con distintas temáticas y obstáculos | Pixel art kawaii en tonos pastel |
 
-### 📂 Abrir el Proyecto
-1. Descarga el proyecto.
-2. Abre **Unity**.
-3. Haz clic en **"Add"** ➝ **"Add project from disk"**.
-4. Selecciona el archivo descargado del repositorio.
+## Características principales
 
-### ▶️ Ejecutar el Juego
-1. En la parte superior de Unity, haz clic en el **botón de "Play"** ▶️.
-2. Sigue las instrucciones dentro del juego.
+| Área | Qué incluye |
+|---|---|
+| **Movimiento** | Corre en ambas direcciones y salta para esquivar obstáculos. |
+| **Interacción** | Recoge frutas y trofeos. Empuja cajas para superar obstáculos. |
+| **Enemigos** | Patrullan horizontalmente a pie o volando y miran en la dirección del movimiento. El contacto con un enemigo termina la partida. |
+| **Trampas** | Púas, mazas giratorias, fuego y sierras. |
+| **Victoria** | Recoge la copa del cuarto nivel para ganar. |
 
----
+## Flujo del juego
 
-## 🔗 Video Demostrativo
-📽️ Mira el funcionamiento del juego aquí: [YouTube](https://www.youtube.com/watch?v=KPqFYElM3qQ)
+```mermaid
+flowchart LR
+    Menu[Menú principal] -->|Ver instrucciones| Instrucciones[Instrucciones]
+    Menu -->|Iniciar| Partida[Partida]
+    Partida -->|Recoger la copa final| Victoria[You Win]
+    Partida -->|Perder| Derrota[Game Over]
+    Victoria -->|Reiniciar| Partida
+    Derrota -->|Reiniciar| Partida
+    Victoria -->|Salir| Fin
+    Derrota -->|Salir| Fin
+```
 
-## 📷 Vista Previa 
-![Vista previa](https://github.com/Franciscaii/GameUnity_PixelNinja/blob/main/Captura%20de%20pantalla%202025-01-18%20154633.png)
+## Tecnologías
 
+| Área | Tecnología |
+|---|---|
+| Motor | Unity **2022.3.43f1** |
+| Herramientas 2D | Unity 2D Feature Set **2.0.1** |
 
+## Instalación y uso
+
+1. Instala **Unity 2022.3.43f1** desde Unity Hub.
+2. Clona el repositorio con el comando de abajo o descarga y descomprime el ZIP desde GitHub.
+3. En Unity Hub, selecciona **Add → Add project from disk** y abre la carpeta que contiene `Assets/`, `Packages/` y `ProjectSettings/`.
+4. En Unity, abre [`SampleScene.unity`](Assets/Scenes/SampleScene.unity) y pulsa **Play**.
+5. En el menú principal, abre **Instrucciones** para consultar los controles o inicia la partida.
+
+```bash
+git clone https://github.com/Franciscaii/GameUnity_PixelNinja.git
+```
+
+## Estructura del proyecto
+
+| Carpeta o archivo | Contenido |
+|---|---|
+| [`Assets/`](Assets/) | Escenas y recursos del juego. |
+| [`Assets/Scenes/SampleScene.unity`](Assets/Scenes/SampleScene.unity) | Escena habilitada en la configuración de compilación. |
+| [`Packages/manifest.json`](Packages/manifest.json) | Dependencias del proyecto. |
+| [`ProjectSettings/`](ProjectSettings/) | Configuración del proyecto y versión del editor.
