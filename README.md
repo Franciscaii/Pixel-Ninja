@@ -14,7 +14,7 @@
 
 ## Video
 
-[Ver la demostración en YouTube](https://www.youtube.com/watch?v=KPqFYElM3qQ)
+[▶️Ver la demostración en YouTube](https://www.youtube.com/watch?v=KPqFYElM3qQ)
 
 ![Vista previa de Pixel Ninja](Captura%20de%20pantalla%202025-01-18%20154633.png)
 
